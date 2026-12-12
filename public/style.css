@@ -1,0 +1,64 @@
+.underweight {
+    color:blue;
+}
+.normal {
+    color:green;
+}
+.overweight {
+    color:orange;
+}
+.obese {
+    color:red;
+}
+body {
+    margin: 0;
+    padding: 2rem 1rem;
+    font-family: system-ui, sans-serif;
+    text-align: center;
+    background-color: #f4f7fb;
+    color: #1f2937;
+}
+
+form {
+    display: grid;
+    gap: 1rem;
+    box-sizing: border-box;
+    width: 100%;
+    max-width: 26rem;
+    margin: 1.5rem auto 0;
+    padding: 1.25rem;
+    background-color: white;
+    border: 1px solid #d1d5db;
+    border-radius: 12px;
+}
+
+form input,
+form button {
+    box-sizing: border-box;
+    width: 100%;
+    min-width: 0;
+    padding: 0.75rem;
+    border-radius: 8px;
+    font: inherit;
+}
+
+form input {
+    border: 1px solid #9ca3af;
+}
+
+form button {
+    border: 0;
+    background-color: #1d4ed8;
+    color: white;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+form button:hover {
+    background-color: #1e40af;
+}
+
+form :focus-visible {
+    outline: 2px solid #1d4ed8;
+    outline-offset: 2px;
+}
